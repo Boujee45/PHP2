@@ -1,0 +1,113 @@
+2025-07-09 21:16:29 - process_order.php script started (MySQL version).
+2025-07-10 17:31:33 - process_order.php script started (MySQL version).
+2025-07-10 19:46:59 - process_order.php script started (MySQL version).
+2025-07-10 19:46:59 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 19:49:10 - process_order.php script started (MySQL version).
+2025-07-10 19:49:10 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:01:52 - process_order.php script started (MySQL version).
+2025-07-10 21:01:53 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:02:18 - process_order.php script started (MySQL version).
+2025-07-10 21:02:18 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:06:39 - process_order.php script started (MySQL version).
+2025-07-10 21:06:39 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:07:53 - process_order.php script started (MySQL version).
+2025-07-10 21:07:54 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:13:33 - process_order.php script started (MySQL version).
+2025-07-10 21:13:33 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:15:26 - process_order.php script started (MySQL version).
+2025-07-10 21:15:27 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:22:23 - process_order.php script started (MySQL version).
+2025-07-10 21:22:23 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:25:51 - process_order.php script started (MySQL version).
+2025-07-10 21:25:51 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-07-10 21:36:26 - process_order.php script started (MySQL version).
+2025-07-10 21:36:26 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:39:11 - process_order.php script started (MySQL version).
+2025-07-10 21:39:11 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:39:13 - process_order.php script started (MySQL version).
+2025-07-10 21:39:13 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:39:51 - process_order.php script started (MySQL version).
+2025-07-10 21:39:51 - Database connection error: Connection failed: Access denied for user 'root'@'localhost' (using password: NO)
+2025-07-10 21:39:53 - process_order.php script started (MySQL version).
+2025-07-10 21:39:53 - Database connection error: Connection failed: Access denied for user 'root'@'localhost' (using password: NO)
+2025-07-10 21:39:54 - process_order.php script started (MySQL version).
+2025-07-10 21:39:54 - Database connection error: Connection failed: Access denied for user 'root'@'localhost' (using password: NO)
+2025-07-10 21:39:54 - process_order.php script started (MySQL version).
+2025-07-10 21:39:54 - Database connection error: Connection failed: Access denied for user 'root'@'localhost' (using password: NO)
+2025-07-10 21:39:55 - process_order.php script started (MySQL version).
+2025-07-10 21:39:55 - Database connection error: Connection failed: Access denied for user 'root'@'localhost' (using password: NO)
+2025-07-10 21:39:55 - process_order.php script started (MySQL version).
+2025-07-10 21:39:55 - Database connection error: Connection failed: Access denied for user 'root'@'localhost' (using password: NO)
+2025-07-10 21:39:55 - process_order.php script started (MySQL version).
+2025-07-10 21:39:55 - Database connection error: Connection failed: Access denied for user 'root'@'localhost' (using password: NO)
+2025-07-10 21:40:14 - process_order.php script started (MySQL version).
+2025-07-10 21:40:14 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:40:15 - process_order.php script started (MySQL version).
+2025-07-10 21:40:15 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:40:15 - process_order.php script started (MySQL version).
+2025-07-10 21:40:15 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:40:16 - process_order.php script started (MySQL version).
+2025-07-10 21:40:16 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:40:16 - process_order.php script started (MySQL version).
+2025-07-10 21:40:16 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:42:14 - process_order.php script started (MySQL version).
+2025-07-10 21:42:14 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-10 21:42:27 - process_order.php script started (MySQL version).
+2025-07-10 21:42:27 - Database connection error: Connection failed: Unknown database 'store'
+2025-07-11 05:58:16 - process_order.php script started (MySQL version).
+2025-11-03 10:49:32 - process_order.php script started (MySQL version).
+2025-11-03 10:49:32 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 10:50:31 - process_order.php script started (MySQL version).
+2025-11-03 10:50:31 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 11:15:15 - process_order.php script started (MySQL version).
+2025-11-03 11:15:15 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 11:23:42 - process_order.php script started (MySQL version).
+2025-11-03 11:23:42 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 11:26:05 - process_order.php script started (MySQL version).
+2025-11-03 11:26:05 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 11:27:20 - process_order.php script started (MySQL version).
+2025-11-03 11:27:20 - Database connection error: Connection failed: Unknown database 'mtumba_store_db'
+2025-11-03 11:29:49 - process_order.php script started (MySQL version).
+2025-11-03 11:29:49 - Successfully connected to MySQL database.
+2025-11-03 11:29:49 - Form submitted via POST.
+2025-11-03 11:29:49 - Processed item: Casual Shirts, Quantity: 2, Final Total: KES 1000.
+2025-11-03 11:29:49 - Database statement preparation failed: Table 'contact_db.orders' doesn't exist
+2025-11-03 11:29:49 - Order processing failed due to validation/database errors: Database query preparation failed. 
+                            Please try again later. (Error: Table 'contact_db.orders' doesn't exist)
+2025-11-03 11:29:49 - Database connection closed.
+2025-11-03 11:31:51 - process_order.php script started (MySQL version).
+2025-11-03 11:31:51 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 11:32:08 - process_order.php script started (MySQL version).
+2025-11-03 11:32:08 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 11:43:50 - process_order.php script started (MySQL version).
+2025-11-03 11:43:50 - process_order.php script started (MySQL version).
+2025-11-03 11:43:50 - Database connection error: Connection failed: Unknown database 'store'
+2025-11-03 11:43:51 - Database connection error: Connection failed: Unknown database 'store'
+2026-05-01 19:48:55 - process_order.php script started (MySQL version).
+2026-05-01 19:48:55 - Successfully connected to MySQL database.
+2026-05-01 19:48:55 - Form submitted via POST.
+2026-05-01 19:48:55 - Processed item: Vintage Denim Jeans, Quantity: 1, Final Total: KES 800.
+2026-05-01 19:48:55 - Database statement preparation failed: Table 'store.orders' doesn't exist
+2026-05-01 19:48:55 - Order processing failed due to validation/database errors: Database query preparation failed. 
+                            Please try again later. (Error: Table 'store.orders' doesn't exist)
+2026-05-01 19:48:55 - Database connection closed.
+2026-05-01 21:29:08 - process_order.php script started (MySQL version).
+2026-05-01 21:29:08 - Successfully connected to MySQL database.
+2026-05-01 21:29:08 - Form submitted via POST.
+2026-05-01 21:29:08 - Processed item: Vintage Denim Jeans, Quantity: 1, Final Total: KES 800.
+2026-05-01 21:31:14 - process_order.php script started (MySQL version).
+2026-05-01 21:31:14 - Successfully connected to MySQL database.
+2026-05-01 21:31:14 - Form submitted via POST.
+2026-05-01 21:31:14 - Processed item: Vintage Denim Jeans, Quantity: 1, Final Total: KES 800.
+2026-05-01 21:31:14 - Order successfully saved to database.
+                                 Order ID: 0
+2026-05-01 21:31:14 - Database connection closed.
+2026-05-01 21:33:17 - process_order.php script started (MySQL version).
+2026-05-01 21:33:17 - Successfully connected to MySQL database.
+2026-05-01 21:33:17 - Form submitted via POST.
+2026-05-01 21:33:17 - Processed item: Vintage Denim Jeans, Quantity: 1, Final Total: KES 800.
+2026-05-01 21:33:17 - Processed item: Leather Jacket, Quantity: 1, Final Total: KES 1500.
+2026-05-01 21:33:17 - Processed item: Sneakers, Quantity: 1, Final Total: KES 1200.
+2026-05-01 21:33:17 - Order successfully saved to database.
+                                 Order ID: 0
+2026-05-01 21:33:17 - Database connection closed.

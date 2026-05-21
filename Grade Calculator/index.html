@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta  charset="utf-8">
+        <title>www.grade.com</title>
+        <link rel="Stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="container">
+            <h1>Grade  Calculator</h1>
+            <form id="grade">
+                <label for="studName">Student Name:</label>
+                <input type="text" id="studName" required>
+                
+                <label for="marks">Marks(0-100):</label>
+                <input type="number" id="marks" min="0" max="100" required>
+                
+                <button type="button" id="cal-btn">Calculate Grade</button>
+            </form>
+            <div id="result"></div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

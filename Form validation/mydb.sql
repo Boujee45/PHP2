@@ -1,0 +1,1 @@
+create table contacts(name varchar(20),filename);

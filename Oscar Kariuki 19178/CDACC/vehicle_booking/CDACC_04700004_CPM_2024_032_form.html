@@ -1,0 +1,167 @@
+ <!--CDACC_04700004_CPM_2024_032
+ Vehicle Service Booking System
+ Name:Oscar Kariuki-->
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Vehicle Service Booking</title> 
+    <!-- Link to Tailwind CSS CDN for styling --> 
+    <script src="https://cdn.tailwindcss.com"></script> 
+    <style> 
+        /* Custom styles for the Inter font and general body styling */ 
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #f0f4f8; /* Light gray background */ 
+            color: #334155; /* Darker text color */ 
+            display: flex; 
+            justify-content: center; 
+            align-items: flex-start; /* Align items to the top */ 
+            min-height: 100vh; /* Minimum height of the viewport */ 
+            padding: 2rem; /* Padding around the content */ 
+            box-sizing: border-box; /* Include padding in element's total width and height */ 
+        } 
+        .container { 
+            background-color: #ffffff; /* White background for the container */ 
+            padding: 2.5rem; /* More padding inside the container */ 
+            border-radius: 1.5rem; /* More rounded corners */ 
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Larger, softer shadow */ 
+            max-width: 90%; /* Max width for responsiveness */ 
+            width: 700px; /* Fixed width for larger screens */ 
+            display: flex; 
+            flex-direction: column; 
+            gap: 1.5rem; /* Space between sections */ 
+        } 
+        h1 { 
+            color: #1e3a8a; /* Darker blue for headings */ 
+            font-size: 2.5rem; /* Larger heading font size */ 
+            font-weight: 700; /* Bold font weight */ 
+            text-align: center; 
+            margin-bottom: 1.5rem; 
+        } 
+        label { 
+            font-weight: 600; 
+            color: #475569; 
+            margin-bottom: 0.5rem; 
+            display: block; /* Make label a block element for better spacing */ 
+        } 
+        input[type="text"], input[type="email"] { 
+            width: 100%; 
+            padding: 0.75rem; 
+            border: 1px solid #cbd5e1; /* Light gray border */ 
+            border-radius: 0.75rem; /* Rounded corners */ 
+            font-size: 1rem; 
+            color: #334155; 
+            box-sizing: border-box; /* Ensure padding doesn't increase width */ 
+        } 
+        input[type="checkbox"] { 
+            margin-right: 0.75rem; 
+            width: 1.25rem; /* Larger checkbox size */ 
+            height: 1.25rem; /* Larger checkbox size */ 
+            accent-color: #3b82f6; /* Accent color for checkbox */ 
+        } 
+        .checkbox-group label { 
+            display: flex; 
+            align-items: center; 
+            margin-bottom: 0.75rem; 
+            font-weight: normal; /* Reset font-weight for individual checkbox labels */ 
+            color: #334155; 
+        } 
+        .submit-button { 
+            background-color: #3b82f6; /* Blue background */ 
+            color: white; 
+            padding: 1rem 1.5rem; 
+            border-radius: 0.75rem; 
+            font-size: 1.25rem; 
+            font-weight: 700; 
+            cursor: pointer; 
+            transition: background-color 0.3s ease, transform 0.2s ease; 
+            width: 100%; /* Full width button */ 
+            margin-top: 1.5rem; 
+            border: none; /* Remove default button border */ 
+            box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3); /* Soft shadow */ 
+        } 
+        .submit-button:hover { 
+            background-color: #2563eb; /* Darker blue on hover */ 
+            transform: translateY(-2px); /* Slight lift effect */ 
+        } 
+        .submit-button:active { 
+            transform: translateY(0); /* Press effect */ 
+        } 
+ 
+        /* Responsive adjustments */ 
+        @media (max-width: 768px) { 
+            .container { 
+                padding: 1.5rem; 
+            } 
+            h1 { 
+                font-size: 2rem; 
+            } 
+            label { 
+                font-size: 0.9rem; 
+            } 
+            input[type="text"], input[type="email"] { 
+                padding: 0.6rem; 
+                font-size: 0.9rem; 
+            } 
+            .submit-button { 
+                padding: 0.8rem 1.2rem; 
+                font-size: 1rem; 
+            } 
+        } 
+    </style> 
+</head> 
+<body> 
+    <div class="container"> 
+        <h1>Book Your Vehicle Service</h1> 
+ 
+        <!-- The form submits data to booking.php using the POST 
+        method --> 
+        <form action="CDACC_04700004_CPM_2024_032_booking.php" method="POST" class="space-y-6"> 
+            <!-- Customer Name Input --> 
+            <div> 
+                <label for="customerName">Customer Name:</label> 
+                <input type="text" id="customerName" name="customerName" 
+                placeholder="Enter your full name" required 
+                class="mt-1 focus:ring-blue-500 focus:border-blue-500 
+                block w-full shadow-sm sm:text-sm 
+                border-gray-300 rounded-md"> 
+            </div> 
+ 
+            <!-- Vehicle Registration Number Input --> 
+            <div> 
+                <label for="vehicleRegNo">Vehicle Registration Number:</label> 
+                <input type="text" id="vehicleRegNo"name="vehicleRegNo" 
+                placeholder="e.g., KCA 123A" required 
+                class="mt-1 focus:ring-blue-500 focus:border-blue-500 
+                block w-full shadow-sm sm:text-sm border-gray-300 rounded-md"> 
+            </div> 
+ 
+            <!-- Service Selection Checkboxes --> 
+            <div> 
+                <label class="mb-2">Select Services:</label> 
+                <div class="checkbox-group space-y-2"> 
+                    <label> 
+                        <input type="checkbox" name="services[]" value="Oil Change"> 
+                        Oil Change - KES 2,500 
+                    </label> 
+                    <label> 
+                        <input type="checkbox" name="services[]" value="Engine Diagnostics"> 
+                        Engine Diagnostics - KES 4,000 
+                    </label> 
+                    <label> 
+                        <input type="checkbox" name="services[]" value="Brake Service"> 
+                        Brake Service - KES 3,000 
+                    </label> 
+                </div> 
+            </div> 
+ 
+            <!-- Submit Button --> 
+            <button type="submit" class="submit-button"> 
+                Book Service 
+            </button> 
+        </form> 
+    </div> 
+</body> 
+</html>
